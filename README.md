@@ -1,15 +1,26 @@
-<h1 align="center">Hi 👋, I'm Dhruv</h1>
-<h3 align="center">A frontend developer from India</h3>
+## Dhruv Kulkarni
 
+Cybersecurity and Criminal Justice student at Northeastern University (Class of 2028), based in Boston. I build security tools, mostly in Python, and I'm looking for a summer 2027 security internship.
 
-- 🔭 I’m currently working on [java-cafe]([https://github.com/dhruvkulkarni02/vaultkey](https://github.com/dhruvkulkarni02/java-cafe))
+Currently an inside sales co-op at [Elisity](https://www.elisity.com), working with IT and security leaders on zero trust and microsegmentation. Previously a teaching assistant for Program Design and Implementation 2 at Northeastern, helping 300+ students debug Java.
 
-- 🌱 I’m currently learning **Flutter, JS and Node**
+### Projects
 
-- 💬 Ask me about **Java, Python and Flutter**
+**[VaultKey](https://github.com/dhruvkulkarni02/vaultkey)** · Python, published on PyPI and Homebrew\
+An offline password manager for the terminal. The vault is one encrypted file using AES-256-GCM, with keys derived by Argon2id. I found a design flaw in an early version that allowed fast offline guessing and fixed it with a new vault format and a migration path. It also has lockout, crash-safe writes, HaveIBeenPwned breach checks, a threat model, and CI across Linux, macOS and Windows.
 
-- 📫 How to reach me **kulkarnidhruv02@gmail.com**
+**[Second Act](https://github.com/dhruvkulkarni02/second-act)** · Microsoft × Premier League hackathon\
+A five-agent system, built solo in six days, that turns live match events into half-time tactical briefings. Every prediction is written as a test that a watcher agent confirms or rejects in the second half, and a verifier agent checks each claim against match data so no invented numbers reach the screen. Deployed on Azure Container Apps.
 
+**Machine learning intrusion detection** · research project\
+Trained and compared classifiers for detecting malicious network traffic, weighing accuracy, speed and false positives, and wrote up the method and results in a 4,000-word paper.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> <a href="https://unrealengine.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/kenangundogan/fontisto/036b7eca71aab1bef8e6a0518f7329f13ed62f6b/icons/svg/brand/unreal-engine.svg" alt="unreal" width="40" height="40"/> </a> </p>
+### Skills
+
+- **Security:** cryptography and secure design, threat modeling, vulnerability testing, networking (TCP/IP, HTTP, DNS)
+- **Languages:** Python, Java, JavaScript, C, SQL, Dart
+- **Tools:** Git, GitHub Actions, pytest, Linux, scikit-learn, pandas, Claude Code
+
+### Contact
+
+[LinkedIn](https://www.linkedin.com/in/dhruvkulkarni02) · kulkarnidhruv02@gmail.com
