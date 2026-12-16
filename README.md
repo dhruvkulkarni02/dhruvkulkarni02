@@ -1,26 +1,33 @@
 ## Dhruv Kulkarni
 
-Cybersecurity and Criminal Justice student at Northeastern University (Class of 2028), based in Boston. I build security tools, mostly in Python, and I'm looking for a summer 2027 security internship.
+I build security tools in Python and investigate digital evidence. I study Cybersecurity and Criminal Justice at Northeastern University in Boston, graduating in 2028.
 
-Currently an inside sales co-op at [Elisity](https://www.elisity.com), working with IT and security leaders on zero trust and microsegmentation. Previously a teaching assistant for Program Design and Implementation 2 at Northeastern, helping 300+ students debug Java.
+I'm looking for a **Summer 2027 internship** in security engineering, detection engineering or security operations.
 
-### Projects
+[Portfolio](https://dhruvkulkarni02.github.io/) · [Résumé (PDF)](https://dhruvkulkarni02.github.io/assets/Dhruv_Kulkarni_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/dhruvkulkarni02) · [Email](mailto:kulkarnidhruv02@gmail.com)
 
-**[VaultKey](https://github.com/dhruvkulkarni02/vaultkey)** · Python, published on PyPI and Homebrew\
-An offline password manager for the terminal. The vault is one encrypted file using AES-256-GCM, with keys derived by Argon2id. I found a design flaw in an early version that allowed fast offline guessing and fixed it with a new vault format and a migration path. It also has lockout, crash-safe writes, HaveIBeenPwned breach checks, a threat model, and CI across Linux, macOS and Windows.
+### Selected work
 
-**[Second Act](https://github.com/dhruvkulkarni02/second-act)** · Microsoft × Premier League hackathon\
-A five-agent system, built solo in six days, that turns live match events into half-time tactical briefings. Every prediction is written as a test that a watcher agent confirms or rejects in the second half, and a verifier agent checks each claim against match data so no invented numbers reach the screen. Deployed on Azure Container Apps.
+**[VaultKey](https://github.com/dhruvkulkarni02/vaultkey) · Python password manager**
 
-**Machine learning intrusion detection** · research project\
-Trained and compared classifiers for detecting malicious network traffic, weighing accuracy, speed and false positives, and wrote up the method and results in a 4,000-word paper.
+I built an offline password manager for the terminal. When I found a design flaw that allowed fast offline password guessing, I redesigned the vault format and wrote a migration path for existing vaults. VaultKey is available through Homebrew and [GitHub Releases](https://github.com/dhruvkulkarni02/vaultkey/releases/latest).
 
-### Skills
+[What went wrong and how I fixed it](https://dev.to/dhruvkulkarni02/my-password-manager-had-a-shortcut-around-its-own-encryption-41k3) · [Threat model](https://github.com/dhruvkulkarni02/vaultkey/blob/main/THREAT_MODEL.md)
 
-- **Security:** cryptography and secure design, threat modeling, vulnerability testing, networking (TCP/IP, HTTP, DNS)
-- **Languages:** Python, Java, JavaScript, C, SQL, Dart
-- **Tools:** Git, GitHub Actions, pytest, Linux, scikit-learn, pandas, Claude Code
+**[OSINT investigations](https://github.com/dhruvkulkarni02/osint-writeups) · Trace Labs**
 
-### Contact
+For [Ghost Ship](https://github.com/dhruvkulkarni02/osint-writeups/tree/main/2026-ghost-ship), I used image geolocation, maritime records and corporate registries to check leads. My write-ups explain how I verified each finding and which questions stayed open, without disclosing personal details or challenge answers.
 
-[LinkedIn](https://www.linkedin.com/in/dhruvkulkarni02) · kulkarnidhruv02@gmail.com
+**[Second Act](https://github.com/dhruvkulkarni02/second-act) · Microsoft × Premier League hackathon**
+
+I built five agents that turn simulated football matches into half-time briefings. One checks claims against match data. Another revisits predictions in the second half to see which ones held up.
+
+[Live demo](https://second-act.bluecliff-fc92b3c6.swedencentral.azurecontainerapps.io/) · [Evaluation and limitations](https://github.com/dhruvkulkarni02/second-act/blob/main/docs/evaluation.md)
+
+### Research and experience
+
+- **Intrusion detection:** I compared machine learning classifiers for identifying malicious network traffic and wrote a research paper on the trade-offs between accuracy, speed and false positives.
+- **[Elisity](https://www.elisity.com):** Inside sales co-op focused on zero trust and microsegmentation.
+- **Northeastern:** As a teaching assistant for Program Design and Implementation 2, I helped over 300 students debug Java programs.
+
+**Tools I use:** Python, pytest and GitHub Actions for development, Splunk for security labs, and scikit-learn and pandas for research.
